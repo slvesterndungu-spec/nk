@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.studentregistration.StudentRegistrationController"
+            prefWidth="800"
+            prefHeight="620"
+            stylesheets="@student-registration.css"
+            styleClass="main-container">
+
+    <top>
+        <VBox alignment="CENTER" spacing="8" styleClass="header">
+            <Label text="STUDENT REGISTRATION SYSTEM" styleClass="title-label"/>
+            <Label text="Enter Student Details Below" styleClass="subtitle-label"/>
+        </VBox>
+    </top>
+
+    <center>
+        <GridPane hgap="18" vgap="20" alignment="CENTER" styleClass="form-grid">
+            <columnConstraints>
+                <ColumnConstraints minWidth="155"/>
+                <ColumnConstraints minWidth="310" hgrow="ALWAYS"/>
+            </columnConstraints>
+
+            <Label text="Student ID:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <TextField fx:id="studentIdField" promptText="Enter student ID"
+                       GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+            <Label text="Full Name:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <TextField fx:id="nameField" promptText="Enter full name"
+                       GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+            <Label text="Gender:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+            <ComboBox fx:id="genderComboBox" promptText="Select gender" maxWidth="Infinity"
+                      GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+            <Label text="Date of Birth:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+            <DatePicker fx:id="dobPicker" promptText="Select date of birth" maxWidth="Infinity"
+                        GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+            <Label text="Course:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+            <TextField fx:id="courseField" promptText="Enter course"
+                       GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+            <Label text="Phone Number:" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+            <TextField fx:id="phoneField" promptText="Enter phone number"
+                       GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+            <HBox spacing="14" alignment="CENTER_RIGHT"
+                  GridPane.rowIndex="6" GridPane.columnIndex="1">
+                <Button text="REGISTER" onAction="#handleRegister" styleClass="green-button"/>
+                <Button text="CLEAR" onAction="#handleClear" styleClass="secondary-button"/>
+            </HBox>
+        </GridPane>
+    </center>
+
+    <bottom>
+        <Label fx:id="statusLabel"
+               text="Ready to register student."
+               maxWidth="Infinity"
+               styleClass="status-label"/>
+    </bottom>
+</BorderPane>

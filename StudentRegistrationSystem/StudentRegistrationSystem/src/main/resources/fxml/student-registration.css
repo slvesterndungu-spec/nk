@@ -1,0 +1,82 @@
+.main-container {
+    -fx-background-color: #f1f3f4;
+    -fx-font-family: "Arial";
+}
+
+.header {
+    -fx-padding: 30 20 22 20;
+    -fx-background-color: #ffffff;
+}
+
+.title-label {
+    -fx-font-size: 23px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #174d35;
+}
+
+.subtitle-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #555555;
+}
+
+.form-grid {
+    -fx-padding: 35 45 35 45;
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 10;
+    -fx-border-color: #d9dfdb;
+    -fx-border-radius: 10;
+}
+
+.form-grid > Label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #26352d;
+}
+
+.text-field, .combo-box, .date-picker {
+    -fx-pref-height: 38px;
+    -fx-font-size: 14px;
+}
+
+.green-button {
+    -fx-background-color: #21834b;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 10 22 10 22;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.green-button:hover {
+    -fx-background-color: #176638;
+}
+
+.secondary-button {
+    -fx-background-color: #66736b;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 10 22 10 22;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #4c5850;
+}
+
+.status-label {
+    -fx-padding: 18 25 18 25;
+    -fx-background-color: #e4e9e5;
+    -fx-text-fill: #34483b;
+    -fx-font-size: 13px;
+}
+
+.error-message {
+    -fx-text-fill: #c62828;
+    -fx-font-weight: bold;
+}
+
+.success-message {
+    -fx-text-fill: #18743b;
+    -fx-font-weight: bold;
+}
